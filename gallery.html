@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Cultural Fest 2026</title>
+  <link rel="stylesheet" href="../css/style.css?v=4">
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="../index.html" class="brand">CULTURAL FEST 2026</a>
+      <nav aria-label="Primary Navigation">
+        <a href="../index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="register.html">Register</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-intro">
+      <h1>Campus Archive &amp; Moments</h1>
+      <p class="subtitle">Click any frame to open full-screen preview.</p>
+    </div>
+
+    <div class="cards">
+      <figure class="glass-block gallery-item">
+        <div class="gallery-thumb">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=800&q=80" alt="Crowd cheering under stage lights at Pronite concert">
+        </div>
+        <figcaption><strong>Pronite Finale:</strong> Main Ground Arena packed during headliner set.</figcaption>
+      </figure>
+
+      <figure class="glass-block gallery-item">
+        <div class="gallery-thumb">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="Live rock band performing with electric guitars on stage">
+        </div>
+        <figcaption><strong>Decibel Clash:</strong> Harmonics Music Society soundcheck &amp; finals.</figcaption>
+      </figure>
+
+      <figure class="glass-block gallery-item">
+        <div class="gallery-thumb">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=80" alt="Contemporary dance crew performing synchronized routine">
+        </div>
+        <figcaption><strong>Nritya Sangram:</strong> Juventas dance crew taking the auditorium stage.</figcaption>
+      </figure>
+
+      <figure class="glass-block gallery-item">
+        <div class="gallery-thumb">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Close up of microphone during freestyle rap battle">
+        </div>
+        <figcaption><strong>Concrete Cypher:</strong> Freestyle rap knockouts in Block-B courtyard.</figcaption>
+      </figure>
+
+      <figure class="glass-block gallery-item">
+        <div class="gallery-thumb">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="Students sketching and painting posters during art jam">
+        </div>
+        <figcaption><strong>Pixel &amp; Ink:</strong> Live campus art and poster jam session.</figcaption>
+      </figure>
+
+      <figure class="glass-block gallery-item">
+        <div class="gallery-thumb">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="Confetti and stage lights during festival closing ceremony">
+        </div>
+        <figcaption><strong>Closing Ceremony:</strong> Award distribution and DJ night wrap-up.</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <div id="lightbox" class="modal" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <div class="glass-block modal-content">
+      <img id="lightbox-img" src="" alt="" style="width:100%;max-height:70vh;object-fit:contain;border-radius:10px;margin-bottom:0.85rem">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem">
+        <p id="lightbox-cap" style="color:var(--ink-muted)"></p>
+        <button type="button" id="close-modal" class="btn btn-accent">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-wrap">
+      <span>Cultural Fest 2026 &bull; Group B10 (DCSE0152) &bull; NIET Greater Noida</span>
+      <span>Accessible Captions &amp; Lightbox</span>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

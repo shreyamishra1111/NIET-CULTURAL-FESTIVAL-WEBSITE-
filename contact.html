@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Cultural Fest 2026</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="../index.html" class="brand">CULTURAL FEST <span class="brand-tag">2026</span></a>
+      <nav aria-label="Primary Navigation">
+        <a href="../index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="event-details.html">Details</a>
+        <a href="register.html">Register</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="glass-block">
+        <span class="badge">Organising Desk</span>
+        <h1>Contact &amp; Enquiries</h1>
+        <p class="subtitle">Questions about outstation passes, equipment rules, or sponsorships? Drop a message.</p>
+
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cName">Full name</label>
+              <input type="text" id="cName" name="cName" placeholder="Your full name" required>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="cEmail">Email address</label>
+              <input type="email" id="cEmail" name="cEmail" placeholder="you@example.com" required>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="field full">
+              <label for="cMessage">Enquiry message</label>
+              <textarea id="cMessage" name="cMessage" rows="4" placeholder="Write at least 10 characters..." required></textarea>
+              <span class="error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="field full">
+              <button type="submit" class="btn btn-primary">Send Enquiry</button>
+            </div>
+          </div>
+        </form>
+
+        <div id="contact-status" class="status-banner" role="status" aria-live="polite"></div>
+      </div>
+
+      <aside class="glass-block">
+        <h2>Venue &amp; Team B10</h2>
+        <p style="margin-bottom:0.75rem"><strong>Campus:</strong> NIET, 19 Knowledge Park-II, Institutional Area, Greater Noida, UP 201306</p>
+        <p style="margin-bottom:0.75rem"><strong>Helpdesk:</strong> culturalfest@niet.co.in</p>
+        <p style="margin-bottom:0.75rem"><strong>Timings:</strong> 10:00 AM – 8:30 PM (Dec 21–23)</p>
+        <hr style="border-color:var(--glass-border);margin:1rem 0">
+        <p style="font-size:0.85rem;color:var(--text-muted)">
+          <strong>Group B10:</strong> Shivanshu Srivastav, Shivansh Rawat, Shivansh Yadav, Shivesh Pathak, Shreya Mishra
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <span>Cultural Fest 2026 • Group B10 (DCSE0152) • NIET Greater Noida</span>
+      <span>SDG 4 &amp; SDG 11 Campus Initiative</span>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

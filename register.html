@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Cultural Fest 2026</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="../index.html" class="brand">CULTURAL FEST <span class="brand-tag">2026</span></a>
+      <nav aria-label="Primary Navigation">
+        <a href="../index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="event-details.html">Details</a>
+        <a href="register.html" class="active">Register</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="glass-block" style="max-width:760px;margin:0 auto">
+      <span class="badge">Instant Fest Pass • Supabase Synced</span>
+      <h1>Join the Celebration</h1>
+      <p class="subtitle">Fill in your details below to register and generate your unique entry pass ID.</p>
+
+      <form id="register-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="NAME" required>
+            <span class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@niet.co.in" required>
+            <span class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" maxlength="10" required>
+            <span class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="year">Year of study</label>
+            <select id="year" name="year" required>
+              <option value="">Select year</option>
+              <option value="1st Year">1st Year</option>
+              <option value="2nd Year">2nd Year</option>
+              <option value="3rd Year">3rd Year</option>
+              <option value="4th Year">4th Year</option>
+            </select>
+            <span class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <div class="field full">
+            <label for="eventType">Preferred event type</label>
+            <select id="eventType" name="eventType" required>
+              <option value="">Choose category</option>
+              <option value="Music">Music (Decibel Clash / Concrete Cypher)</option>
+              <option value="Dance">Dance (Nritya Sangram)</option>
+              <option value="Drama">Drama (Awaaz Nukkad Natak)</option>
+              <option value="Art">Art (Pixel &amp; Ink Poster Jam)</option>
+              <option value="Pronite">Pronite (Star Concert Pass)</option>
+            </select>
+            <span class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <div class="field full">
+            <button type="submit" class="btn btn-accent">Generate Fest Pass</button>
+          </div>
+        </div>
+      </form>
+
+      <div id="reg-status" class="status-banner" role="status" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <span>Cultural Fest 2026 • Group B10 (DCSE0152) • NIET Greater Noida</span>
+      <span>Client-side Validation + Supabase Postgres</span>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
